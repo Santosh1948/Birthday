@@ -55,8 +55,8 @@ export const galleryImages = [
 export const funnyMoments = [
   {
     emoji: '😂',
-    text: 'Tum mujhe daant bhi deti thi...',
-    reaction: 'But phir 5 minute baad sab normal ho jata tha 😅',
+    text: 'Chocolate curry',
+    reaction: 'Moton Curry ko choclate curry mai 🤢.',
   },
   {
     emoji: '🍽️',
