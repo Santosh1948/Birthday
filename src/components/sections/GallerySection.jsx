@@ -22,7 +22,7 @@ export default function GallerySection({ onNext }) {
             Memory Gallery
           </h2>
           <p className="text-sm sm:text-base text-[#8b7a9a] mt-2">
-            Humari kuch favourite yaadein... tap karke dekho ✨
+            Tumhari kuch yaadein... tap karke dekho ✨
           </p>
         </div>
 
